@@ -1,0 +1,7 @@
+# Cache Python
+__pycache__/
+*.pyc
+
+# Fichiers OS
+.DS_Store
+Thumbs.db
